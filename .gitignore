@@ -1,0 +1,12 @@
+/.venv/
+/vector_store/
+/data/
+/.idea/
+__pycache__/
+*.py[cod]
+*.sqlite3
+*.sqlite3-*
+*.csv.bz2
+*.tar.gz
+.env
+.streamlit/secrets.toml
